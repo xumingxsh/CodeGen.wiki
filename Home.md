@@ -21,3 +21,5 @@ https://github.com/xumingxsh/HiSQLManager<br/>
 一个将SQL语句相关内容从代码中抽离到XML中,并根据主键访问的库,也就是一个SQL语句的缓存库,后期该库的功能有所扩展,可以缓存XML中自己期望缓存的可扩展内容.它有一个Java的版本(https://github.com/xumingxsh/hijdb)<br/>
 4. 其他<br/>
 至于自己下力气比较多的Web相关的抽象,由于目前使用方向的关系,还没有整理,而且在应用中,也基本不实用前端控制器,而是使用MVC,以及对JavaScript理解的加深,所以该部分会有较大的改动,暂时还没有整理.只有一个依照次思路写的一个客户端程序(https://github.com/xumingxsh/HiCSClient).
+
+最后,该程序还有一个基于Python2.7的实现,路径:https://github.com/xumingxsh/Mysql_CodeGen. 虽然表现方式与本程序不同,本质还是一致的.
